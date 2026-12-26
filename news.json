@@ -2,7 +2,8 @@
     "app":  {
                 "latest":  "0.11.4"
             },
-    "list":  [
+    "list": [
+    {"id": "2026-12-26-test-gift", "date": "2026-12-26", "title": "おくりもののテスト", "text": "お知らせから、おくりものが届くかのテストです。\n\n下の「受け取る」を押すと、どんぐりとしずくがもらえます。", "gift": {"donguri": 100, "shizuku": 10, "until": "2026-12-31"}, "en": {"title": "Gift test", "text": "This is a test of gifts sent with news.\n\nTap Claim below to get acorns and dew."}},
                  {
                      "id":  "2026-12-26-english",
                      "date":  "2026-12-26",
