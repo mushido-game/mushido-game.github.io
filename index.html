@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ムシドウ お知らせ</title>
+<style>
+body{margin:0;background:#18120e;color:#f4e9d2;font-family:"Yu Gothic",Meiryo,sans-serif;line-height:1.8}
+main{max-width:680px;margin:0 auto;padding:32px 16px}
+h1{color:#ffcf5a;font-size:1.6rem}
+article{border-left:4px solid #e2521c;background:#241a14;padding:12px 16px;margin:0 0 16px}
+h2{margin:0;font-size:1.1rem}
+time{color:#ffcf5a;font-size:.85rem}
+p{margin:.5em 0 0;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<main>
+<h1>ムシドウ お知らせ</h1>
+<div id="list">読みこんでいます。</div>
+</main>
+<script>
+fetch("news.json").then(r=>r.json()).then(d=>{
+  const today=new Date().toLocaleDateString("sv-SE"), box=document.getElementById("list");
+  box.textContent="";
+  for(const m of d.list.filter(m=>m.date<=today).sort((a,b)=>a.date<b.date?1:-1)){
+    const a=document.createElement("article");
+    for(const [t,k] of [["time","date"],["h2","title"],["p","text"]]){
+      const e=document.createElement(t); e.textContent=m[k]; a.append(e);
+    }
+    box.append(a);
+  }
+}).catch(()=>{document.getElementById("list").textContent="お知らせを読みこめませんでした。時間をおいて、もう一度開いてください。"});
+</script>
+</body>
+</html>

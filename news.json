@@ -1,0 +1,77 @@
+{
+    "app":  {
+                "latest":  "0.11.4"
+            },
+    "list":  [
+                 {
+                     "id":  "2026-12-26-english",
+                     "date":  "2026-12-26",
+                     "title":  "英語でも遊べるようになりました",
+                     "text":  "TOP画面の「メニュー」にある地球の印のボタンで、日本語と英語を切りかえられます。",
+                     "en":  {
+                                "title":  "Now playable in English",
+                                "text":  "Tap the globe button in the Menu on the top screen to switch between Japanese and English."
+                            }
+                 },
+                 {
+                     "id":  "2026-12-26-molt",
+                     "date":  "2026-12-26",
+                     "title":  "確定演出を直しました",
+                     "text":  "パックを開けるとき、幼虫 → さなぎ → 成虫の影絵が、ほとんど流れない不具合を直しました。\n\nさなぎまでなら★4、成虫まで羽化したら★5の虫が必ず入っています。",
+                     "en":  {
+                                "title":  "Rare pack scene fixed",
+                                "text":  "The larva, pupa and adult shadow scene almost never played when opening packs. It is now fixed.\n\nIf it stops at the pupa, a ★4 bug is inside. If the adult emerges, a ★5 bug is inside."
+                            }
+                 },
+                 {
+                     "id":  "2026-12-26-zukan",
+                     "date":  "2026-12-26",
+                     "title":  "図鑑が見やすくなりました",
+                     "text":  "突き・組み・捌きごとに分けて並べ、持っている虫が目立つようにしました。\n\n「くわしく」では、虫の絵を大きく見られます。",
+                     "en":  {
+                                "title":  "A clearer Field Guide",
+                                "text":  "Bugs are now grouped by Thrust, Grapple and Dodge, and the ones you own stand out.\n\nOpen Details to see a large picture of each bug."
+                            }
+                 },
+                 {
+                     "id":  "2026-12-26-box",
+                     "date":  "2026-12-26",
+                     "title":  "お知らせボックスができました",
+                     "text":  "新しい遊びや直したところを、ここでお知らせします。\n\nまだ読んでいないお知らせがあると、メニューに赤い印がつきます。",
+                     "en":  {
+                                "title":  "The news box is here",
+                                "text":  "New features and fixes will be posted here.\n\nA red mark on the menu means there is unread news."
+                            }
+                 },
+                 {
+                     "id":  "2026-12-26-arts",
+                     "date":  "2026-12-26",
+                     "title":  "陣と型が9つふえました",
+                     "text":  "新しい陣は4つ、新しい型は5つです。\n\n■ 季節の歩み\nミッションを4つおえると陣、8つ全部で型がもらえます。\n\n■ リーグ戦\n若葉・青葉・大樹の優勝で、1つずつもらえます。前に優勝した人には、もう届いています。\n\n通信対戦とドラフト戦では、はじめからの6つだけが働きます。",
+                     "en":  {
+                                "title":  "9 new formations and styles",
+                                "text":  "There are 4 new formations and 5 new styles.\n\n■ Season Path\nFinish 4 missions for a formation, and all 8 for a style.\n\n■ Leagues\nWin the Sprout, Verdant and Great Tree Leagues to get one each. If you have already won, it has been delivered.\n\nIn Online and Draft Battles, only the first 6 work."
+                            }
+                 },
+                 {
+                     "id":  "2026-12-26-science",
+                     "date":  "2026-12-26",
+                     "title":  "標本に学術情報がつきました",
+                     "text":  "標本箱の虫を押して「学術情報」を開くと、正しい学名、分類、分布、食べもの、絶滅のおそれなどを読めます。",
+                     "en":  {
+                                "title":  "Science notes for specimens",
+                                "text":  "Press a bug in the Specimen Box, then \"Science\", to read its scientific name, classification, range, food and conservation status."
+                            }
+                 },
+                 {
+                     "id":  "2026-12-26-guest",
+                     "date":  "2026-12-26",
+                     "title":  "リーグ戦に番人が乱入！",
+                     "text":  "一度優勝したリーグでは、たまに最強クラスの番人が準決勝で待っています。\n\n番人の虫と技は、すべて最大まで強化ずみ。勝てば、どんぐりのおまけがあります。\n\n番人に負けたときは、大樹リーグでも、下のリーグからのやり直しにはなりません。",
+                     "en":  {
+                                "title":  "Wardens break into the leagues!",
+                                "text":  "In leagues you have won, a top-class warden sometimes waits in the semifinal.\n\nEvery bug and move of a warden is fully upgraded. Win for bonus acorns.\n\nLosing to a warden never sends you back to a lower league, even in the Great Tree League."
+                            }
+                 }
+             ]
+}
